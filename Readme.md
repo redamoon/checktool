@@ -1,38 +1,20 @@
 # HTML・CSS・JS CheckTask
 
 コードのチェックツールとして使用するためのGulpタスクです。<br>
-エラーレポートはvalidationsディレクトリに格納されます。
+エラーレポートは `_test_dest_check/validations` ディレクトリに格納されます。
 
 ## チェックツール
 
-* gulp-w3c-html-validation
-* gulp-w3c-css
-* gulp-jshint
+| 対象 | パッケージ | 備考 |
+| --- | --- | --- |
+| HTML | [html-validate](https://html-validate.org/) | 旧 `gulp-w3c-html-validation` のローカル代替 |
+| CSS | [csstree-validator](https://github.com/csstree/validator) | 旧 `gulp-w3c-css` のローカル代替 |
+| JS | [ESLint](https://eslint.org/) | 旧 JSHint / Plato の代替 |
+| Accessibility | [axe-core](https://github.com/dequelabs/axe-core) | 旧 `gulp-axe-webdriver` の代替 |
 
 ## Node Version
 
-* v6.9.1
-
-## Node Version install
-
-* macOS・Linuxは、ndenvのインストール
-* Windowsは、nodistのインストール
-
-### ndenv install (macOS・Linux)
-
-[ndenv](https://github.com/riywo/ndenv) install document
-
-### nodist install (Windows)
-
-[nodist](http://qiita.com/satoyan419/items/56e0b5f35912b9374305) install document
-
-## yarn install
-
-[yarn](https://yarnpkg.com/en/docs/install) install document
-
-* macOS
-* Windows
-* Linux
+* Node.js `^22.22.2` または `>=24.8.0`（推奨: v22.24.0）
 
 ## Install
 
@@ -42,13 +24,7 @@ yarn install
 
 ## Start
 
-HTML・CSS・JSのチェックを行う際に実行するコマンド
-
-### Check List
-
-* W3C HTML
-* W3C CSS
-* JSHint
+HTML・CSS・JS・アクセシビリティのチェックを行い、レポートを ZIP にまとめます。
 
 ```
 yarn start
@@ -56,11 +32,8 @@ yarn start
 
 ## axe
 
-アクセシビリティのチェックを行う際に実行するコマンド
-
-### Check List
+アクセシビリティのチェックのみを実行します。Chrome / Chromium があればそれを使い、見つからない場合は jsdom にフォールバックします。実行ファイルの場所は `CHROME_PATH` または `PUPPETEER_EXECUTABLE_PATH` で指定できます。
 
 ```
 yarn axe
 ```
-
