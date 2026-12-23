@@ -1,27 +1,30 @@
 {
   "name": "checktool",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "gulpfile.js",
   "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^22.22.2 || >=24.8.0"
+  },
   "scripts": {
     "start": "gulp",
-    "axe": "gulp axe"
+    "axe": "gulp axe",
+    "audit": "yarn audit"
   },
   "devDependencies": {
-    "del": "^3.0.0",
-    "gulp": "^3.9.1",
-    "gulp-axe-webdriver": "^1.4.0",
-    "gulp-beautify": "^2.0.1",
-    "gulp-cache": "^0.4.6",
-    "gulp-jshint": "^2.0.4",
-    "gulp-plato": "^1.0.2",
-    "gulp-rename": "^1.2.2",
-    "gulp-util": "^3.0.8",
-    "gulp-w3c-css": "^1.0.1",
-    "gulp-w3c-html-validation": "^0.0.1",
-    "gulp-zip": "^4.0.0",
-    "jshint": "^2.9.5",
-    "jshint-stylish": "^2.2.1",
-    "run-sequence": "^2.1.0"
+    "@axe-core/puppeteer": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "axe-core": "^4.14.1",
+    "csstree-validator": "^4.0.1",
+    "del": "^9.0.1",
+    "eslint": "^10.17.0",
+    "glob": "^15.0.10",
+    "globals": "^17.15.1",
+    "gulp": "^5.0.1",
+    "gulp-zip": "^6.1.0",
+    "html-validate": "^11.30.0",
+    "jsdom": "^31.3.0",
+    "puppeteer-core": "^26.3.0"
   }
 }

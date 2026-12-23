@@ -39,6 +39,7 @@ Thumbs.db
 .vagrant.d
 .idea
 node_modules
+_test_dest_check
 components
 bower
 bower_components
